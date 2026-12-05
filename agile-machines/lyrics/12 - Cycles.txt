@@ -1,0 +1,49 @@
+[Intro]
+Cycles
+Count the cycles
+
+[Verse]
+Nothing's free on the chain, everything's a cost
+Every instruction counted, nothing gets lost
+Seventy million cycles, that's the limit per transaction
+Go over the line and there's no more action
+Post quantum check, that's a heavy load
+Hash based verify, millions on the road
+Lattice is quicker but it still takes weight
+Two or three of these and you're filling up the plate
+
+[Chorus]
+Count the cycles, count the bytes
+Quantum safe ain't cheap but it's worth the fight
+Bigger signature, bigger fee tonight
+Count the cycles, do it right
+
+[Verse]
+Then the bytes, the witness is fat
+Signature in kilobytes, you gotta pay for that
+Fee is by the size, so the fee goes up
+More bytes in the block, fewer fit in the cup
+And watch the old lock, it won't hash a witness
+Over thirty two K, that's the limit for business
+So you put the big proof in your own lock's place
+Plan it out right, keep it in the space
+
+[Chorus]
+Count the cycles, count the bytes
+Quantum safe ain't cheap but it's worth the fight
+Bigger signature, bigger fee tonight
+Count the cycles, do it right
+
+[Verse]
+I'm not gonna tell you that it's all smooth
+There's a price on the future and you pay to move
+But the price is known, it's printed on the tin
+Count the cycles, measure it, then go in
+Better pay a little more than lose it all
+Count it up, count it up, before the fall
+
+[Chorus]
+Count the cycles, count the bytes
+Quantum safe ain't cheap but it's worth the fight
+Bigger signature, bigger fee tonight
+Count the cycles, do it right

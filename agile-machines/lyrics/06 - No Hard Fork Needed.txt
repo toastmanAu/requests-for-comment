@@ -1,0 +1,53 @@
+[Intro]
+No hard fork
+No hard fork needed
+
+[Verse]
+New algorithm, fresh off the press
+Standardized, peer reviewed, passed every test
+Other chains are drafting a proposal for a year
+Arguing in forums while the threat gets near
+Over here a coder writes it up in C or Rust
+Compiles to RISC-V, that's the only must
+Deploys it in a cell with a transaction fee
+Now it's on the chain for the world to see
+
+[Chorus]
+No hard fork needed, just deploy a cell
+No hard fork needed, now the chain can tell
+New math in a script, every node runs it fine
+No hard fork needed, gonna use it on time
+
+[Verse]
+Every full node runs the same machine
+C K B V M, RISC-V clean
+It doesn't need an update to understand your math
+It just executes the code and counts the cycles on the path
+No miner needs to signal, no client needs a patch
+New lock goes live and there's nothing to match
+Users opt in when they're ready to go
+Move their cells across and the old ones go slow
+
+[Chorus]
+No hard fork needed, just deploy a cell
+No hard fork needed, now the chain can tell
+New math in a script, every node runs it fine
+No hard fork needed, gonna use it on time
+
+[Bridge]
+Say no hard fork
+No hard fork
+Say just deploy
+Just deploy
+
+[Verse]
+That's the beauty of a chain that's built to be a base
+Keep the consensus small, give the code the space
+The future comes in faster than they plan
+Ship it in a cell and the chain says yes we can
+
+[Chorus]
+No hard fork needed, just deploy a cell
+No hard fork needed, now the chain can tell
+New math in a script, every node runs it fine
+No hard fork needed, gonna use it on time

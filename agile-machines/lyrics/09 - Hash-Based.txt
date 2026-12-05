@@ -1,0 +1,45 @@
+[Verse]
+Let me tell you about a signature that leans on hashes only
+No curves, no lattices, the assumption is lonely
+S L H D S A, federal standard two oh five
+Stateless hash based, keeps your keys alive
+Built on trees of hashes, few time keys at the leaves
+A hypertree of signatures, that's the way it weaves
+If the hash holds strong then the signature stands
+That's the smallest bet in cryptography's hands
+
+[Chorus]
+Hash based, hash based
+Only trust the hash, nothing else in the case
+Big signature, small key, slow pace
+But it's standing when the curves get erased
+
+[Verse]
+Now here's the catch, I'll keep it real with you
+The signatures are big, eight kilobytes up to nearly fifty
+Takes cycles to check, all those hashes add up
+On a chain with a budget, you gotta fill the cup
+But the public key is tiny, thirty two bytes or so
+And the security story is the simplest one I know
+You don't need new math that we've only known for years
+Just a hash function, and the hash has no peers
+
+[Chorus]
+Hash based, hash based
+Only trust the hash, nothing else in the case
+Big signature, small key, slow pace
+But it's standing when the curves get erased
+
+[Verse]
+On C K B you put it in a lock, it runs today
+Somebody wrote the verifier, deployed it all the way
+Witness carries the signature, the lock does the work
+Hashing up the tree to the root, no quirk
+Conservative choice for the long haul
+If you're scared of the future, this one's standing tall
+
+[Chorus]
+Hash based, hash based
+Only trust the hash, nothing else in the case
+Big signature, small key, slow pace
+But it's standing when the curves get erased

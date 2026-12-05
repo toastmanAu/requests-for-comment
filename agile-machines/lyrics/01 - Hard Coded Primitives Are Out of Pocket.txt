@@ -1,0 +1,52 @@
+[Intro]
+Yeah
+Hard coded primitives
+That's out of pocket
+
+[Verse]
+You built a chain and you welded the curve to the floor
+One signature scheme and you nailed it to the door
+Every node checks it the same way, baked in the core
+So when that curve starts cracking, what you got it for
+Changing it later means a fork and a fight
+Every miner, every node, got to upgrade overnight
+Exchanges, wallets, all of them in line
+Coordinating millions, and you're running out of time
+On C K B the lock is code inside a cell
+The chain don't know your curve and it don't need to tell
+It runs the script and asks one question, yes or no
+Did the lock return zero, then the cell can go
+
+[Chorus]
+Hard coded primitives, that's out of pocket
+Lock it in the protocol and you can't unlock it
+Put it in a script, put the script in a cell
+When the math gets broken, you can swap it as well
+
+[Verse]
+I don't need permission and I don't need a vote
+Write a new verifier, deploy it, that's all she wrote
+RISC-V in the virtual machine, any math will run
+If it compiles down, then the lock is done
+Signature, hash, whatever you prefer
+The consensus doesn't care which one you were
+That's the difference, write it on the wall
+The chain checks the script, the script checks it all
+
+[Chorus]
+Hard coded primitives, that's out of pocket
+Lock it in the protocol and you can't unlock it
+Put it in a script, put the script in a cell
+When the math gets broken, you can swap it as well
+
+[Verse]
+They told me it's secure for a hundred years
+But the math keeps moving and the papers keep appearing
+Machines reading research faster than we can
+So I'm not betting everything on one curve's lifespan
+Keep the base layer simple, keep the logic in the lock
+Upgrade what you sign with, never stop the block
+
+[Outro]
+Hard coded primitives
+Out of pocket

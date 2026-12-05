@@ -1,0 +1,49 @@
+[Intro]
+Passkey
+Tap it
+
+[Verse]
+Pull out the phone, put my thumb on the glass
+Secure chip inside sign it fast
+No seed phrase written on a paper in a drawer
+The key never leaves, that's what the chip is for
+Web authentication, the browser standard way
+Curve called secp two five six r one, they say
+Different from the default, a whole other curve
+But the chain don't mind, it's got the nerve
+
+[Chorus]
+Passkey, passkey, tap it and it's signed
+Different curve, same chain, no fork in line
+The lock knows the math and the chip knows the key
+That's a passkey wallet on C K B
+
+[Verse]
+Somebody wrote a lock that verifies the r one curve
+Deployed it in a cell and it's ready to serve
+JoyID took it, made a wallet out of that
+Sign with your face or your finger, simple as that
+Never had to ask the miners for a thing
+Never had to fork, never had to bring
+A proposal to a vote, never had to wait
+Just a script in a cell and the door's open, mate
+
+[Chorus]
+Passkey, passkey, tap it and it's signed
+Different curve, same chain, no fork in line
+The lock knows the math and the chip knows the key
+That's a passkey wallet on C K B
+
+[Verse]
+That's the proof that it works, it already shipped
+New curve on the chain from a script, just a script
+And the next one coming might be quantum safe
+Same road, same rules, same base
+Tap it, tap it, the cell is mine
+Tap it, tap it, every time
+
+[Chorus]
+Passkey, passkey, tap it and it's signed
+Different curve, same chain, no fork in line
+The lock knows the math and the chip knows the key
+That's a passkey wallet on C K B

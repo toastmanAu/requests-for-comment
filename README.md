@@ -4,6 +4,7 @@ Albums by **Based Knowledge**, with lyrics written from the
 [Nervos Network RFCs](https://github.com/nervosnetwork/rfcs). Each track takes one RFC section and
 sets what it says to music; the source is linked beside every track. Volumes 1 to 4 are hip hop,
 volume 5 is rock ballads, volume 6 is electronic dance music, volume 7 is country and reggae, volume 8 is jazz and soul, volume 9 is funk and pop, volume 10 is metal and punk, volume 11 is blues and folk and volume 12 is gospel and Latin.
+At the end is **Agile Machines**, a standalone hip hop album about cryptographic agility on CKB.
 
 This repository holds the high-fidelity masters: 320 kbps MP3s with tags and embedded cover art,
 plus the cover images and lyric sheets.
@@ -252,13 +253,33 @@ Gospel and Latin, from choir, quartet and spiritual gospel to salsa, bolero, cum
 | 12 | [Lock and Type](vol-12/12%20-%20Lock%20and%20Type.mp3) | 2:52 | Son cubano | [RFC 45 Filter Data Generation](https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0045-client-block-filter/0045-client-block-filter.md) | [lyrics](vol-12/lyrics/12%20-%20Lock%20and%20Type.txt) |
 | 13 | [Every Two Thousand](vol-12/13%20-%20Every%20Two%20Thousand.mp3) | 3:00 | Uptempo gospel praise | [RFC 45 Client Operation](https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0045-client-block-filter/0045-client-block-filter.md) | [lyrics](vol-12/lyrics/13%20-%20Every%20Two%20Thousand.txt) |
 
+## Also by Based Knowledge: Agile Machines
+
+A standalone hip hop album about cryptographic agility on Nervos CKB: locks are scripts, so a broken signature scheme can be swapped without a hard fork. Every track is a different hip hop style, from boom bap, crunk and G-funk to drill, Memphis phonk, cloud rap and grime, and links the spec or RFC behind its lyrics. 13 tracks.
+
+| # | Track | Length | Style | Source | Lyrics |
+|---|---|---|---|---|---|
+| 1 | [Hard Coded Primitives Are Out of Pocket](agile-machines/01%20-%20Hard%20Coded%20Primitives%20Are%20Out%20of%20Pocket.mp3) | 2:08 | Hardcore boom bap | [RFC 24: Genesis Script List](https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0024-ckb-genesis-script-list/0024-ckb-genesis-script-list.md) | [lyrics](agile-machines/lyrics/01%20-%20Hard%20Coded%20Primitives%20Are%20Out%20of%20Pocket.txt) |
+| 2 | [Whatcha Gonna Do (When the Algo Turns On You)](agile-machines/02%20-%20Whatcha%20Gonna%20Do%20(When%20the%20Algo%20Turns%20On%20You).mp3) | 2:51 | Crunk | [The first SHA-1 collision (Google, 2017)](https://security.googleblog.com/2017/02/announcing-first-sha1-collision.html) | [lyrics](agile-machines/lyrics/02%20-%20Whatcha%20Gonna%20Do%20(When%20the%20Algo%20Turns%20On%20You).txt) |
+| 3 | [Secure Till It's Not](agile-machines/03%20-%20Secure%20Till%20It's%20Not.mp3) | 2:31 | Dark trap | [NIST Post-Quantum Cryptography](https://csrc.nist.gov/projects/post-quantum-cryptography) | [lyrics](agile-machines/lyrics/03%20-%20Secure%20Till%20It's%20Not.txt) |
+| 4 | [What If You're Wrong?](agile-machines/04%20-%20What%20If%20You're%20Wrong.mp3) | 2:11 | Jazz rap | [RFC 10: Eaglesong](https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0010-eaglesong/0010-eaglesong.md) | [lyrics](agile-machines/lyrics/04%20-%20What%20If%20You're%20Wrong.txt) |
+| 5 | [The Lock Is Just a Script](agile-machines/05%20-%20The%20Lock%20Is%20Just%20a%20Script.mp3) | 2:39 | G-funk | [RFC 22: Transaction Structure](https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0022-transaction-structure/0022-transaction-structure.md) | [lyrics](agile-machines/lyrics/05%20-%20The%20Lock%20Is%20Just%20a%20Script.txt) |
+| 6 | [No Hard Fork Needed](agile-machines/06%20-%20No%20Hard%20Fork%20Needed.mp3) | 2:05 | 80s electro | [RFC 3: CKB-VM](https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0003-ckb-vm/0003-ckb-vm.md) | [lyrics](agile-machines/lyrics/06%20-%20No%20Hard%20Fork%20Needed.txt) |
+| 7 | [Hash of the Key](agile-machines/07%20-%20Hash%20of%20the%20Key.mp3) | 2:27 | Drill | [RFC 24: Genesis Script List](https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0024-ckb-genesis-script-list/0024-ckb-genesis-script-list.md) | [lyrics](agile-machines/lyrics/07%20-%20Hash%20of%20the%20Key.txt) |
+| 8 | [Swap the Lock](agile-machines/08%20-%20Swap%20the%20Lock.mp3) | 1:57 | Memphis phonk | [RFC 42: Omnilock](https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0042-omnilock/0042-omnilock.md) | [lyrics](agile-machines/lyrics/08%20-%20Swap%20the%20Lock.txt) |
+| 9 | [Hash-Based](agile-machines/09%20-%20Hash-Based.mp3) | 2:00 | Jazzy boom bap | [FIPS 205: SLH-DSA](https://csrc.nist.gov/pubs/fips/205/final) | [lyrics](agile-machines/lyrics/09%20-%20Hash-Based.txt) |
+| 10 | [Lattice](agile-machines/10%20-%20Lattice.mp3) | 3:07 | Cloud rap | [FIPS 204: ML-DSA](https://csrc.nist.gov/pubs/fips/204/final) | [lyrics](agile-machines/lyrics/10%20-%20Lattice.txt) |
+| 11 | [Passkey](agile-machines/11%20-%20Passkey.mp3) | 2:00 | Breakbeat | [W3C Web Authentication](https://www.w3.org/TR/webauthn-2/) | [lyrics](agile-machines/lyrics/11%20-%20Passkey.txt) |
+| 12 | [Cycles](agile-machines/12%20-%20Cycles.mp3) | 2:30 | UK grime | [RFC 14: VM Cycle Limits](https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0014-vm-cycle-limits/0014-vm-cycle-limits.md) | [lyrics](agile-machines/lyrics/12%20-%20Cycles.txt) |
+| 13 | [Agile](agile-machines/13%20-%20Agile.mp3) | 2:41 | Melodic trap | [NIST Post-Quantum Cryptography](https://csrc.nist.gov/projects/post-quantum-cryptography) | [lyrics](agile-machines/lyrics/13%20-%20Agile.txt) |
+
 ## How it was made
 
-- **Lyrics** were written from the RFC text, section by section.
+- **Lyrics** were written from the RFC text, section by section (Agile Machines from the specs linked beside each track).
 - **Vocals and music** were generated with the [YuE2](https://huggingface.co/m-a-p/YuE2-3B) song model.
 - **Cover art** was generated with FLUX 3 Klein.
 - **Mastering** is automated: per-track tone and stereo correction, compression and a true-peak
-  limiter, to about -10 LUFS with peaks at -1 dBTP (the rock ballads sit a little quieter, at -11).
+  limiter, to about -10 LUFS with peaks at -1 dBTP (the rock ballads sit a little quieter, at -11, and Agile Machines at -12 with peaks at -2 dBTP).
 
 ## Use
 

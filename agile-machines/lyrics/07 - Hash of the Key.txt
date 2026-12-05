@@ -1,0 +1,49 @@
+[Intro]
+Hash of the key
+Never show the key
+
+[Verse]
+Public key out in the open, that's a target on your back
+Sitting on the ledger, waiting for the day they attack
+Some chains showed it from the start, paid to the key direct
+Coins sitting there for years with the key exposed, unchecked
+On my lock the args hold a hash, twenty bytes, that's it
+Blake one sixty of the key, nothing more to fit
+Nobody sees the key till the day I spend
+And by then the cell is moving to a brand new end
+
+[Chorus]
+Hash of the key, hash of the key
+You can see where it's locked but you can't see me
+Show it when I spend, then I'm gone, I'm free
+Keep it in the dark, just the hash of the key
+
+[Verse]
+Now listen close, it's not a perfect shield
+When I sign, the key is in the witness, it's revealed
+And if I reuse that address after spending once
+The key is on the chain, so the hash don't do much
+So rotate the lock, new key every time
+Keep the hash in the args and the key off the line
+It buys you time, and time is what you need
+When the curve gets weak you can move with speed
+
+[Chorus]
+Hash of the key, hash of the key
+You can see where it's locked but you can't see me
+Show it when I spend, then I'm gone, I'm free
+Keep it in the dark, just the hash of the key
+
+[Verse]
+Pull up on the curve with a quantum machine
+Gotta find the key first, and the key ain't seen
+Only hashes on the ledger, only hashes in the args
+That's a harder kind of puzzle, that's a different kind of hard
+And when the day comes, I'm already on the move
+New lock, new math, I got nothing to prove
+
+[Chorus]
+Hash of the key, hash of the key
+You can see where it's locked but you can't see me
+Show it when I spend, then I'm gone, I'm free
+Keep it in the dark, just the hash of the key

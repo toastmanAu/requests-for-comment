@@ -1,0 +1,53 @@
+[Intro]
+Lattice
+Lost in the lattice
+
+[Verse]
+Points in a grid in a space so wide
+Hundreds of dimensions with the short vector hide
+Find it if you can, it's a needle in the dark
+That's the hard problem and it leaves no mark
+M L D S A, standard two oh four
+Twenty twenty four, NIST opened the door
+Module lattices, learning with errors
+Noise in the numbers keeps away the terrors
+
+[Chorus]
+Lost in the lattice, lost in the lattice
+Quantum can't find me, nobody can catch this
+Short vector hiding where the math is the thickest
+Lost in the lattice, lost in the lattice
+
+[Verse]
+Signatures smaller than the hash based kind
+Three kilobytes or so, faster on the line
+Public key's bigger, around two K
+But it verifies quick, that's the trade they weigh
+Newer kind of math, so you watch it close
+Researchers poking at it, that's the way it goes
+But the standard is out and the code is here
+Put it in a lock and the path is clear
+
+[Chorus]
+Lost in the lattice, lost in the lattice
+Quantum can't find me, nobody can catch this
+Short vector hiding where the math is the thickest
+Lost in the lattice, lost in the lattice
+
+[Bridge]
+Floating through the grid
+Every point a guess
+Noise on every number
+Nothing to confess
+
+[Verse]
+Deploy the verifier, compile it to RISC-V
+Lattice lock on C K B, running for me
+And if the lattice cracks some day down the line
+Swap it for another, that's the whole design
+
+[Chorus]
+Lost in the lattice, lost in the lattice
+Quantum can't find me, nobody can catch this
+Short vector hiding where the math is the thickest
+Lost in the lattice, lost in the lattice

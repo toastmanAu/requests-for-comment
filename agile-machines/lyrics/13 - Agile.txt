@@ -1,0 +1,53 @@
+[Intro]
+Agile
+Stay agile
+
+[Verse]
+Started with a question, what if you're wrong
+Now we're at the end and we're still going strong
+Hard coded primitives, out of pocket from the start
+Put the math in a script, that's the work of art
+Lock is just a script and the script is in a cell
+Swap it when it's time and you're doing well
+Hash of the key keeps the key in the dark
+Passkey on the phone, already left its mark
+
+[Chorus]
+Stay agile, stay agile
+Change the math, keep the chain the whole while
+Every lock replaceable, every cell can move
+Stay agile, that's the only proof
+
+[Verse]
+Hash based, lattice, whatever comes next
+Write the verifier, deploy it, it flexes
+Count the cycles, pay the bytes, that's the price
+Small cost now to not pay twice
+Secure till it's not, so we're ready for the day
+Whatcha gonna do, we already know the way
+Base layer steady and the locks can grow
+That's the C K B design, now you know
+
+[Chorus]
+Stay agile, stay agile
+Change the math, keep the chain the whole while
+Every lock replaceable, every cell can move
+Stay agile, that's the only proof
+
+[Bridge]
+When the algo turns
+We don't burn
+We just learn
+And we turn
+
+[Verse]
+So here's to the builders who planned for the break
+Who kept the core small for the future's sake
+The math will change, it always has before
+Hard coded primitives, out of pocket, out the door
+
+[Chorus]
+Stay agile, stay agile
+Change the math, keep the chain the whole while
+Every lock replaceable, every cell can move
+Stay agile, that's the only proof

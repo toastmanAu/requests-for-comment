@@ -1,0 +1,49 @@
+[Intro]
+Lean back
+The lock is just a script
+
+[Verse]
+Rolling through the genesis, block number zero
+System cells sitting there, no superhero
+The default lock, secp two five six k one
+Blake one sixty of the public key, and then it's done
+Most folks think that lock's built into the chain
+But it's a binary stored in a cell, plain
+Same as any other code that you deploy
+Same VM, same rules, same toy
+
+[Chorus]
+The lock is just a script, the lock is just a script
+Sitting in a cell where the code is kept
+Nothing special about it, nothing on the throne
+Write your own lock and you can call it home
+
+[Verse]
+Code hash points at the code you wanna run
+Hash type tells you how to find it, data or type, that's fun
+Args carry your key hash, twenty bytes long
+Put it all together and the lock is strong
+When you spend a cell the VM loads it in
+Runs your lock with the witness, see if you win
+Return a zero and the cell is free
+Anything else and it stays with me
+
+[Chorus]
+The lock is just a script, the lock is just a script
+Sitting in a cell where the code is kept
+Nothing special about it, nothing on the throne
+Write your own lock and you can call it home
+
+[Verse]
+So if the default lock ever starts to fade
+There's nothing in the protocol that has to be remade
+Another lock is waiting, sitting in a cell
+Different math inside it, working just as well
+Cruising down the chain with the windows low
+Any curve I want and the chain don't know
+
+[Chorus]
+The lock is just a script, the lock is just a script
+Sitting in a cell where the code is kept
+Nothing special about it, nothing on the throne
+Write your own lock and you can call it home
