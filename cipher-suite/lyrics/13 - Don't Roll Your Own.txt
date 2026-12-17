@@ -1,0 +1,35 @@
+[Intro]
+Last one
+Listen
+
+[Verse 1]
+Think you smarter than the math, wrote your own cipher
+XOR with a password, think you been a sniper
+Everybody can make a lock they cannot break
+Schneier's law, now count up the mistakes
+Timing on the compare, leaking every byte
+Padding oracle talking all through the night
+ECB mode, you can see the penguin there
+Same block, same output, pattern in the air
+
+[Chorus]
+Don't roll your own, don't roll your own
+Use the library that the whole world's known
+Don't roll your own, don't roll your own
+Peer review the code or you're standing alone
+
+[Verse 2]
+From Caesar to the lattice it's the same old song
+The cipher's only strong till somebody proves it wrong
+Kerckhoffs said it: the key's the only secret
+Publish the design and let the whole world tweak it
+Constant time, audited, tested to the bone
+Twenty years of people trying, that's a home
+So respect the craft and respect the ones before
+Every broken cipher taught us how to lock the door
+
+[Chorus]
+Don't roll your own, don't roll your own
+Use the library that the whole world's known
+Don't roll your own, don't roll your own
+Peer review the code or you're standing alone

@@ -1,0 +1,35 @@
+[Intro]
+Le chiffre indéchiffrable
+They said nobody could break it
+
+[Verse 1]
+Fifteen fifty-three, yo, Bellaso had the plan
+Vigenère got the credit, that's the way it ran
+Take a keyword, line it up across the text
+Every letter gets a different shift than the next
+Now the E's ain't E's, they spread across the board
+Frequency analysis can't find the chord
+Three hundred years they called it unbreakable
+Polyalphabetic, the style unmistakable
+
+[Chorus]
+Indecipherable, that's what they said
+Keyword on repeat running through my head
+Indecipherable till the pattern showed
+Every key repeats, now the cipher's exposed
+
+[Verse 2]
+Babbage on the case and then Kasiski wrote it down
+Find the repeating chunks spaced evenly around
+Measure out the gaps and you get the key length
+Split it into columns and you break it at strength
+Every column's just a Caesar shift again
+Count the letters in each and the secret ends
+Lesson in the loop, never let your key repeat
+That's the golden rule from the golden-age beat
+
+[Chorus]
+Indecipherable, that's what they said
+Keyword on repeat running through my head
+Indecipherable till the pattern showed
+Every key repeats, now the cipher's exposed

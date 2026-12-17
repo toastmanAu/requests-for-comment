@@ -1,0 +1,35 @@
+[Intro]
+I know the secret
+But I'm not gonna tell you
+
+[Verse 1]
+Picture a cave with a door in the back
+Only open with a word, and I know the track
+You wait outside and you call out a side
+I walk out that way every time, no lie
+Do it twenty times and the odds get thin
+I can't be guessing, I must know the way in
+But you never heard the word, never learned a thing
+That's zero knowledge, let the proof sing
+
+[Chorus]
+Prove it, prove it
+Without showing what I know
+Prove it, prove it
+Truth without the secret, let it go
+
+[Verse 2]
+Goldwasser, Micali and Rackoff in eighty-five
+Proved a proof could hide and still keep the truth alive
+Now we got SNARKs, tiny proofs, verify fast
+Roll the whole block up and compress the past
+Prove that I'm old enough, don't show my birth date
+Prove that I can pay, don't show my whole estate
+Privacy and trust, used to have to pick one
+Now the math gives both and the choosing is done
+
+[Chorus]
+Prove it, prove it
+Without showing what I know
+Prove it, prove it
+Truth without the secret, let it go

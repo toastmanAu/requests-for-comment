@@ -1,0 +1,35 @@
+[Intro]
+Change one bit
+Watch it all fall down
+
+[Verse 1]
+Feed it any size, get the same length back
+Hash function grinding, it's a one-way track
+Flip a single bit in a gigabyte file
+Half the output changes, that's the avalanche style
+Can't run it backwards, preimage resistant
+Can't find a twin, collision resistant
+Fingerprint the data, put the digest on the chain
+Blocks link together with the hash in the frame
+
+[Chorus]
+Avalanche, avalanche
+One bit moves and the whole thing crash
+Avalanche, avalanche
+Same in, same out, change it, it's a different hash
+
+[Verse 2]
+MD5 dropped, they found a collision
+SHA-1 next, Google shattered the decision
+Two PDFs, different, but the hash was the same
+Now we on SHA-2 and SHA-3 in the game
+Blake and Keccak, sponge and the compression
+Merkle trees stacking, that's a whole progression
+Passwords salted, never store them in the clear
+Hash it slow with Argon, keep the crackers out of here
+
+[Chorus]
+Avalanche, avalanche
+One bit moves and the whole thing crash
+Avalanche, avalanche
+Same in, same out, change it, it's a different hash

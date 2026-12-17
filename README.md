@@ -4,7 +4,8 @@ Albums by **Based Knowledge**, with lyrics written from the
 [Nervos Network RFCs](https://github.com/nervosnetwork/rfcs). Each track takes one RFC section and
 sets what it says to music; the source is linked beside every track. Volumes 1 to 4 are hip hop,
 volume 5 is rock ballads, volume 6 is electronic dance music, volume 7 is country and reggae, volume 8 is jazz and soul, volume 9 is funk and pop, volume 10 is metal and punk, volume 11 is blues and folk and volume 12 is gospel and Latin.
-At the end is **Agile Machines**, a standalone hip hop album about cryptographic agility on CKB.
+At the end are two standalone hip hop albums: **Agile Machines**, about cryptographic agility on CKB, and
+**Cipher Suite**, a history of cryptography from the Caesar shift to post-quantum lattices.
 
 This repository holds the high-fidelity masters: 320 kbps MP3s with tags and embedded cover art,
 plus the cover images and lyric sheets.
@@ -273,15 +274,37 @@ A standalone hip hop album about cryptographic agility on Nervos CKB: locks are 
 | 12 | [Cycles](agile-machines/12%20-%20Cycles.mp3) | 2:30 | UK grime | [RFC 14: VM Cycle Limits](https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0014-vm-cycle-limits/0014-vm-cycle-limits.md) | [lyrics](agile-machines/lyrics/12%20-%20Cycles.txt) |
 | 13 | [Agile](agile-machines/13%20-%20Agile.mp3) | 2:41 | Melodic trap | [NIST Post-Quantum Cryptography](https://csrc.nist.gov/projects/post-quantum-cryptography) | [lyrics](agile-machines/lyrics/13%20-%20Agile.txt) |
 
+## Also by Based Knowledge: Cipher Suite
+
+A standalone hip hop history of cryptography, from the Caesar shift and al-Kindi's frequency analysis through Enigma, Diffie-Hellman, RSA and the Crypto Wars to hashes, elliptic curves, zero knowledge and post-quantum lattices. Every track is a different hip hop style, from 80s electro and Memphis phonk to UK drill and grime, and links a reference for the history in its lyrics. Made with ACE Music V1 Flash rather than YuE2. 13 tracks.
+
+| # | Track | Length | Style | Source | Lyrics |
+|---|---|---|---|---|---|
+| 1 | [Shift Three](cipher-suite/01%20-%20Shift%20Three.mp3) | 1:40 | 80s electro | [Caesar cipher](https://en.wikipedia.org/wiki/Caesar_cipher) | [lyrics](cipher-suite/lyrics/01%20-%20Shift%20Three.txt) |
+| 2 | [Count the Letters](cipher-suite/02%20-%20Count%20the%20Letters.mp3) | 1:41 | Memphis phonk | [Frequency analysis (al-Kindi)](https://en.wikipedia.org/wiki/Frequency_analysis) | [lyrics](cipher-suite/lyrics/02%20-%20Count%20the%20Letters.txt) |
+| 3 | [Indecipherable](cipher-suite/03%20-%20Indecipherable.mp3) | 2:09 | golden-age boom bap | [Vigenère cipher](https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher) | [lyrics](cipher-suite/lyrics/03%20-%20Indecipherable.txt) |
+| 4 | [Bombe](cipher-suite/04%20-%20Bombe.mp3) | 1:46 | orchestral hip hop | [Cryptanalysis of the Enigma](https://en.wikipedia.org/wiki/Cryptanalysis_of_the_Enigma) | [lyrics](cipher-suite/lyrics/04%20-%20Bombe.txt) |
+| 5 | [Use It Once](cipher-suite/05%20-%20Use%20It%20Once.mp3) | 1:29 | soul sample | [One-time pad and Venona](https://en.wikipedia.org/wiki/One-time_pad) | [lyrics](cipher-suite/lyrics/05%20-%20Use%20It%20Once.txt) |
+| 6 | [Mix the Paint](cipher-suite/06%20-%20Mix%20the%20Paint.mp3) | 2:26 | G-funk | [Diffie-Hellman key exchange](https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange) | [lyrics](cipher-suite/lyrics/06%20-%20Mix%20the%20Paint.txt) |
+| 7 | [Two Big Primes](cipher-suite/07%20-%20Two%20Big%20Primes.mp3) | 1:39 | 90s hardcore | [RSA](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) | [lyrics](cipher-suite/lyrics/07%20-%20Two%20Big%20Primes.txt) |
+| 8 | [Munitions](cipher-suite/08%20-%20Munitions.mp3) | 1:18 | crunk | [The Crypto Wars](https://en.wikipedia.org/wiki/Crypto_Wars) | [lyrics](cipher-suite/lyrics/08%20-%20Munitions.txt) |
+| 9 | [Avalanche](cipher-suite/09%20-%20Avalanche.mp3) | 1:58 | UK drill | [Cryptographic hash functions](https://en.wikipedia.org/wiki/Cryptographic_hash_function) | [lyrics](cipher-suite/lyrics/09%20-%20Avalanche.txt) |
+| 10 | [On the Curve](cipher-suite/10%20-%20On%20the%20Curve.mp3) | 1:51 | cloud rap | [Elliptic-curve cryptography](https://en.wikipedia.org/wiki/Elliptic-curve_cryptography) | [lyrics](cipher-suite/lyrics/10%20-%20On%20the%20Curve.txt) |
+| 11 | [Prove It](cipher-suite/11%20-%20Prove%20It.mp3) | 1:45 | jazz rap | [Zero-knowledge proofs](https://en.wikipedia.org/wiki/Zero-knowledge_proof) | [lyrics](cipher-suite/lyrics/11%20-%20Prove%20It.txt) |
+| 12 | [In the Lattice](cipher-suite/12%20-%20In%20the%20Lattice.mp3) | 1:41 | rap-rock trap | [Post-quantum cryptography](https://en.wikipedia.org/wiki/Post-quantum_cryptography) | [lyrics](cipher-suite/lyrics/12%20-%20In%20the%20Lattice.txt) |
+| 13 | [Don't Roll Your Own](cipher-suite/13%20-%20Don't%20Roll%20Your%20Own.mp3) | 2:12 | grime | [Kerckhoffs's principle](https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle) | [lyrics](cipher-suite/lyrics/13%20-%20Don't%20Roll%20Your%20Own.txt) |
+
 ## How it was made
 
-- **Lyrics** were written from the RFC text, section by section (Agile Machines from the specs linked beside each track).
-- **Vocals and music** were generated with the [YuE2](https://huggingface.co/m-a-p/YuE2-3B) song model.
+- **Lyrics** were written from the RFC text, section by section (Agile Machines and Cipher Suite from the sources linked beside each track).
+- **Vocals and music** were generated with the [YuE2](https://huggingface.co/m-a-p/YuE2-3B) song model,
+  except Cipher Suite, which was made with [ACE Music](https://acemusic.ai) V1 Flash.
 - **Cover art** was generated with FLUX 3 Klein.
 - **Mastering** is automated: per-track tone and stereo correction, compression and a true-peak
-  limiter, to about -10 LUFS with peaks at -1 dBTP (the rock ballads sit a little quieter, at -11, and Agile Machines at -12 with peaks at -2 dBTP).
+  limiter, to about -10 LUFS with peaks at -1 dBTP (the rock ballads sit a little quieter, at -11, Agile Machines at -12 with peaks at -2 dBTP, and Cipher Suite at -12 with peaks at -1 dBTP).
 
 ## Use
 
 Free to listen to and share for non-commercial use. The YuE2 model weights are licensed
-CC BY-NC 4.0, so these recordings are not for commercial use.
+CC BY-NC 4.0, so those recordings are not for commercial use. Cipher Suite was made with ACE Music,
+whose licence claims no rights in the music it generates; it is free to listen to and share.

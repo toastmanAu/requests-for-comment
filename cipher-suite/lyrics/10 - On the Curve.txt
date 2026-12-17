@@ -1,0 +1,35 @@
+[Intro]
+Y squared equals x cubed plus a x plus b
+Floating on the curve
+
+[Verse 1]
+Draw a line through two points and it hits a third
+Flip it on the axis, that's the addition word
+Add a point to itself a billion times
+Easy to compute it, but you can't rewind
+Smaller keys, same strength, that's the elliptic way
+Two fifty-six bits does what RSA weighs
+In three thousand bits, so the phone stays light
+Every signature you make is a curve in the night
+
+[Chorus]
+On the curve, on the curve
+Floating through a finite field, I'm lost in the swerve
+On the curve, on the curve
+Scalar times the point, that's a secret well preserved
+
+[Verse 2]
+Secp256k1 holding every coin
+Ed25519 everywhere you join
+But the nonce gotta be random, never use it twice
+Sony signed the PlayStation and they paid the price
+Same nonce, two signatures, solve it for the key
+Private key exposed for the world to see
+Dual EC had a backdoor in the constants they chose
+Trust the curve that's explained, where the reasoning shows
+
+[Chorus]
+On the curve, on the curve
+Floating through a finite field, I'm lost in the swerve
+On the curve, on the curve
+Scalar times the point, that's a secret well preserved

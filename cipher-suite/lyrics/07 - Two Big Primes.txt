@@ -1,0 +1,35 @@
+[Intro]
+R, S, A
+Seventy-seven, MIT
+
+[Verse 1]
+Rivest, Shamir, Adleman, three names on the lock
+Pick two primes, make 'em huge, multiply the stock
+Easy one way, you can multiply in a flash
+Try to go reverse and your computer gon' crash
+Public key out, anybody can encrypt
+Private key home, only I can flip the script
+Sign it with the private, verify with the public
+That's the trapdoor, baby, that's the whole rubric
+
+[Chorus]
+Two big primes, two big primes
+Multiply them easy, factor them for all time
+Two big primes, two big primes
+Keep the factors secret and the message is mine
+
+[Verse 2]
+Martin Gardner put a challenge in the magazine
+RSA-129, the biggest number ever seen
+Took seventeen years and a thousand machines
+To factor it apart, "squeamish ossifrage," it means
+So the keys got bigger, two thousand forty-eight
+Every year the factoring gets better, so we wait
+Trapdoor math holding up the internet's spine
+Long as nobody factors those two big primes
+
+[Chorus]
+Two big primes, two big primes
+Multiply them easy, factor them for all time
+Two big primes, two big primes
+Keep the factors secret and the message is mine

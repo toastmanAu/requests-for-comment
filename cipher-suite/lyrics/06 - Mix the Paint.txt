@@ -1,0 +1,35 @@
+[Intro]
+Nineteen seventy-six
+Diffie and Hellman, Stanford, California
+
+[Verse 1]
+How you share a secret with a stranger on the street
+When everybody listening on every single beat
+Used to need a courier, a briefcase and a chain
+Now we do it out in public and we never say the name
+Take a color that we both agree on, out in the light
+Mix it with your secret, I mix mine on the night
+Trade the mixtures openly, let the whole world see
+Add your secret one more time, now the color's you and me
+
+[Chorus]
+Mix the paint, mix the paint
+Out in public, but they can't
+Unmix what we made
+Same color, never traded, that's the key exchange
+
+[Verse 2]
+Swap the paint for numbers and a prime that's really big
+G to the A mod P, that's the whole gig
+They can see the public parts but the logarithm's hard
+Discrete log keeps the secret, that's the guard
+Merkle had the puzzles and the GCHQ knew
+Ellis, Cocks and Williamson had it first, it's true
+But the paper hit the world and the world got free
+Every HTTPS starts with this melody
+
+[Chorus]
+Mix the paint, mix the paint
+Out in public, but they can't
+Unmix what we made
+Same color, never traded, that's the key exchange

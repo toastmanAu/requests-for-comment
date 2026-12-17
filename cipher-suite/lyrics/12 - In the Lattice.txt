@@ -1,0 +1,35 @@
+[Intro]
+Q-Day coming
+Get in the lattice
+
+[Verse 1]
+Shor's algorithm sitting on a quantum machine
+Factor every prime, break every curve clean
+RSA gone, elliptic curves done
+Every key we trusted falling one by one
+They harvesting now, they decrypt later
+Store the traffic today, crack it on the paper
+So we moving to the lattice, find the shortest vector
+High dimensions hiding like a maze with no exit
+
+[Chorus]
+In the lattice, in the lattice
+Quantum can't touch it, never gonna crack it
+In the lattice, in the lattice
+Learning with errors, put a little noise in the matrix
+
+[Verse 2]
+NIST ran the contest, eight years on the clock
+ML-KEM and ML-DSA on the block
+SLH-DSA built on hashes alone
+Falcon on the side, now the standards are known
+Hybrid in the handshake, classical and new
+If one of them breaks, the other one gets through
+Upgrade before the qubits ever get the size
+Crypto agility, that's how we survive
+
+[Chorus]
+In the lattice, in the lattice
+Quantum can't touch it, never gonna crack it
+In the lattice, in the lattice
+Learning with errors, put a little noise in the matrix
